@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+
+  <link rel="stylesheet" href="../bootstrap-5.0.2-dist/css/bootstrap.rtl.min.css">
+  <style>
+    body { background-color: #f7eaff; }
+    .navbar { background-color: #b56bd9 !important; }
+    .navbar a { color: white !important; }
+    footer { background-color: #9a4bcc !important; }
+  </style>
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-sm bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Patofito</a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navburger"
+              aria-controls="navburger"
+              aria-expanded="false"
+              aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navburger">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" href="#"><b>HOME</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"><b>CATS</b></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"><b>ABOUT</b></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <div id="carouselCaps" class="carousel slide" data-bs-ride="carousel">
+    
+    
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselCaps" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselCaps" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselCaps" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+   
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="muslim.jpg" class="d-block w-100" style="height: 400px; object-fit: cover;" alt="Photo 1">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>FLUFFY CAT</h5>
+          <p>A cute fluffy cat enjoying a calm afternoon.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="oragnge.jpg" class="d-block w-100" style="height: 400px; object-fit: cover;" alt="Photo 2">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>ORANGE TABBY</h5>
+          <p>A playful orange cat full of personality.</p>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="tilapia.jpg" class="d-block w-100" style="height: 400px; object-fit: cover;" alt="Photo 3">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>SLEEPY CAT</h5>
+          <p>A peaceful kitty taking its favorite nap.</p>
+        </div>
+      </div>
+    </div>
+
+  
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCaps" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselCaps" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+ 
+  <section class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="white.jpg" class="img-fluid rounded shadow" alt="About Image">
+      </div>
+      <div class="col-md-6">
+        <h2 class="mb-3">Welcome to the Cat Realm</h2>
+        <p>Enjoy exploring the adorable world of cats — full of charm, fluff, and mischief.</p>
+        <p>This section highlights some of the cutest cats and why they’re loved by many.</p>
+      </div>
+    </div>
+  </section>
+
+ <!-- 3 Columns Section -->
+<section class="container my-5">
+  <div class="row text-center">
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="muslim.jpg" class="card-img-top" alt="Card 1">
+        <div class="card-body">
+          <h5 class="card-title">Royal Cat</h5>
+          <p class="card-text">A majestic cat with elegance and beauty.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="tilapia.jpg" class="card-img-top" alt="Card 2">
+        <div class="card-body">
+          <h5 class="card-title">Explorer Cat</h5>
+          <p class="card-text">A curious kitty who loves adventures.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="white.jpg" class="card-img-top" alt="Card 3">
+        <div class="card-body">
+          <h5 class="card-title">Snowy Cat</h5>
+          <p class="card-text">A soft white cat with a gentle heart.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="text-white text-center py-3 mt-5">
+  <div class="container">
+    <p class="small mb-0">CAT WORLD</p>
+  </div>
+</footer>
+
+
+  <script src="../bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
